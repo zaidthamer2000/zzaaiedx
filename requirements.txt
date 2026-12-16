@@ -14,3 +14,4 @@ imageio-ffmpeg>=0.5     # contains FFmpeg
 py7zr>=0.21
 PySide6>=6.6            # the window
 faster-whisper>=1.0     # speech to text (bundled; the model is bundled or downloaded from inside the program)
+av>=11,<19             # faster-whisper compatibility with PyAV
